@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/water_gate_db?serverTimezone=Asia/Shanghai
+    username: root
+    password: dsh09817
+    driver-class-name: com.mysql.cj.jdbc.Driver
+mybatis:
+  mapper-locations: classpath:mapper/*.xml
+  type-aliases-package: org.example.watergatedemo.entity
