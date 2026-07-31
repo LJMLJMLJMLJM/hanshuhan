@@ -1,8 +1,18 @@
+#spring:
+#  datasource:
+#    url: jdbc:mysql://localhost:3306/water_gate_db?serverTimezone=Asia/Shanghai
+#    username: root
+#    password: dsh09817
+#    driver-class-name: com.mysql.cj.jdbc.Driver
+#mybatis:
+#  mapper-locations: classpath:mapper/*.xml
+#  type-aliases-package: org.example.watergatedemo.entity
+
 spring:
   datasource:
-    url: jdbc:mysql://localhost:3306/water_gate_db?serverTimezone=Asia/Shanghai
-    username: root
-    password: dsh09817
+    url: jdbc:mysql://sl-swift-pixiu-46685664.sqlpub.com:3043/water_gate_db?serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    username: sqlpub
+    password: alp0r2uTWei0Z4EQ
     driver-class-name: com.mysql.cj.jdbc.Driver
 mybatis:
   mapper-locations: classpath:mapper/*.xml
